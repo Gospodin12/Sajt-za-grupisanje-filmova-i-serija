@@ -1,0 +1,100 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="Movies.xsl" ?>
+<Movies>
+    <Movie rating= "R">
+        <Title runtime="177" >The Godfather</Title>
+        <Genre>drama</Genre>
+        <Director>Copola,Francis Ford</Director>
+        <Studio>Paramount Pictures </Studio>
+        <Year>1972 </Year>
+	<link>images/filmovi/filas.mp4</link>
+    </Movie>
+    <Movie rating= "R">
+        <Title runtime="142">The Shwashank Redemption</Title>
+        <Genre> drama</Genre>
+        <Director>Darbont, Frank</Director>
+        <Studio>Columbia Pictures </Studio>
+        <Year> 1994</Year>
+	<link>images/filmovi/fil.mp4</link>
+    </Movie>
+    <Movie rating= "PG">
+        <Title runtime="44">Breaking bad</Title>
+        <Genre> akcija</Genre>
+        <Director> Johnson, Rian  </Director>
+        <Studio>AMC </Studio>
+        <Year> 2008</Year>
+	<link>images/filmovi/filer.mp4</link>
+    </Movie>
+    <Movie rating= "PG">
+        <Title runtime="25">Simpsons</Title>
+        <Genre> komedija</Genre>
+        <Director>Groening, Matt</Director>
+        <Studio>FOX</Studio>
+        <Year> 1989 </Year>
+	<link>N</link>
+    </Movie>
+    <Movie rating= "R">
+        <Title runtime="46">Game of Thrones</Title>
+        <Genre> Romantic Drama</Genre>
+        <Director>Weiss, David </Director>
+        <Studio>HBO</Studio>
+        <Year> 2011</Year>
+	<link>images/filmovi/filar.mp4</link>
+    </Movie>
+    <Movie rating= "NC-17">
+        <Title runtime="153">Passion of Christ</Title>
+        <Genre> drama</Genre>
+        <Director>Gibson, Mel</Director>
+        <Studio>20th century fox</Studio>
+        <Year> 2007</Year>
+	<link>images/filmovi/filko.mp4</link>
+    </Movie>
+    <Movie rating= "PG">
+        <Title runtime="38">Sopranos</Title>
+        <Genre>akcija</Genre>
+        <Director>Nolan, Christopher</Director>
+        <Studio>HBO</Studio>
+        <Year> 1994</Year>
+	<link>N</link>
+    </Movie>
+    <Movie rating= "PG-13">
+        <Title runtime="22">Seinfield</Title>
+        <Genre>komedija</Genre>
+        <Director>Sienfield, Jerry</Director>
+        <Studio>FOX</Studio>
+        <Year> 2001</Year>
+	<link>N</link>
+    </Movie>
+    <Movie rating= "PG-13">
+        <Title runtime="135">A Beautiful Mind</Title>
+        <Genre>Biographical Drama</Genre>
+        <Director>Trice, Howard</Director>
+        <Studio>Imagine Entertainment</Studio>
+        <Year> 2001</Year>
+	<link>N</link>
+    </Movie>
+    <Movie rating= "PG">
+        <Title runtime="56">Big bang theory</Title>
+        <Genre>komedija</Genre>
+        <Director> Lore, Chuck</Director>
+        <Studio>FOX</Studio>
+        <Year> 2012</Year>
+	<link>images/filmovi/fil22.mp4</link>
+    </Movie>
+    <Movie rating= "PG-13">
+        <Title runtime="170">Purab aur Paschim</Title>
+        <Genre>patriotska</Genre>
+        <Director> Manoj, Kumar </Director>
+        <Studio>Vishal Inernational Productions</Studio>
+        <Year> 1970</Year>
+	<link>N</link>
+    </Movie>
+    <Movie rating= "PG-13">
+        <Title runtime="194">The Batman</Title>
+        <Genre>akcija</Genre>
+        <Director>Reeves, Math</Director>
+        <Studio>DC Comics</Studio>
+        <Year> 2022</Year>
+	<link>N</link>
+    </Movie>
+</Movies>

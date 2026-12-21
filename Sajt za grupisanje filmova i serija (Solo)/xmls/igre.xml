@@ -1,0 +1,142 @@
+<?xml version="1.0"?>
+<catalog>
+	<game id="bk101">
+		<author>Rockstar</author>
+		<title>Red Dead Redemption 2</title>
+                <consoles>
+                    <console>PS4</console>
+                    <console>PC</console>       
+                    <console>XBOX</console>  
+                </consoles>
+		<genre>adventure</genre>
+		<price>34.95</price>
+		<publish_date>2018-12-01</publish_date>
+		<description>Cowboys at the age of dying</description>
+		<link>images/igre/th2.jpg</link>
+	</game>
+	<game id="bk102">
+		<author>Ubisoft</author>
+		<title>Assasin's creed</title>
+                <consoles>
+                    <console>PS3</console>
+                    <console>PC</console>       
+                </consoles>
+		<genre>adventure</genre>
+		<price>15.25</price>
+		<publish_date>2008-09-16</publish_date>
+		<description>Assasins fight evil templars</description>
+		<link>images/igre/th1.jpg</link>
+	</game>
+	<game id="bk103">
+		<author>EA</author>
+		<title>Hogwarts Legacy</title>
+                <consoles>
+                    <console>PS4</console>
+                    <console>PS5</console>       
+                    <console>XBOX</console>  
+                </consoles>
+		<genre>fantasy</genre>
+		<price>35.95</price>
+		<publish_date>2023-01-07</publish_date>
+		<description>Wizards fight evil wizards</description>
+		<link>images/igre/th3.jpg</link>
+	</game>
+	<game id="bk104">
+		<author>Rockstar</author>
+		<title>GTA V</title>
+                <consoles>
+                    <console>PS3</console>
+                    <console>PS4</console>     
+                    <console>PS5</console>       
+                    <console>PC</console>  
+                    <console>XBOX</console>  
+                </consoles>
+		<genre>adventure</genre>
+		<price>15.95</price>
+		<publish_date>2013-03-10</publish_date>
+		<description>Three idiots steal cars</description>
+		<link>images/igre/th4.png</link>
+	</game>
+	<game id="bk105">
+		<author>Rockstar</author>
+		<title>Bully</title>
+                <consoles>
+                    <console>PC</console>  
+                </consoles>
+		<genre>adventure</genre>
+		<price>5.05</price>
+		<publish_date>2005-03-10</publish_date>
+		<description>Evil kid beats up other kids</description>
+		<link>images/igre/th5.jpg</link>
+	</game>
+	<game id="bk106">
+		<author>Ubisoft</author>
+		<title>Prince of persia</title>
+                <consoles>
+                    <console>PC</console>  
+                    <console>PS4</console>  
+                </consoles>
+		<genre>fantasy</genre>
+		<price>24.95</price>
+		<publish_date>2003-09-02</publish_date>
+		<description>Spoiled brat controls time</description>
+		<link>images/igre/th6.jpg</link>
+	</game>
+	<game id="bk107">
+		<author>Ubisoft</author>
+		<title>Watchdogs 2</title>
+                <consoles>
+                    <console>PS4</console>        
+                    <console>PC</console>  
+                    <console>XBOX</console>  
+                </consoles>
+		<genre>adventure</genre>
+		<price>4.95</price>
+		<publish_date>2010-11-02</publish_date>
+		<description>Hackers are hacking.</description>
+		<link>images/igre/th7.jpg</link>
+	</game>
+	<game id="bk108">
+		<author>Naughty dog</author>
+		<title>Uncharted</title>
+                <consoles>
+                    <console>PS3</console>  
+                    <console>PS4</console>        
+                    <console>PC</console>  
+                </consoles>
+		<genre>adventure</genre>
+		<price>24.95</price>
+		<publish_date>2010-12-06</publish_date>
+		<description>people are climbing</description>
+		<link>images/igre/th8.jpg</link>
+	</game>
+	<game id="bk109">
+		<author>Naughty dog</author>
+		<title>Last of us</title>
+                <consoles>
+                    <console>PS3</console>  
+                    <console>PS4</console>        
+                    <console>PS5</console>   
+                    <console>PC</console>  
+                </consoles>
+		<genre>horror</genre>
+		<price>44.95</price>
+		<publish_date>2013-07-06</publish_date>
+		<description>Old man and girl kill people</description>
+		<link>images/igre/th9.jpg</link>
+	</game>
+	<game id="bk110">
+		<author>EA</author>
+		<title>God of War</title>
+                <consoles>
+                    <console>PS4</console>
+                    <console>XBOX</console>  
+                </consoles>
+		<genre>fantasy</genre>
+		<price>66.95</price>
+		<publish_date>2018-10-09</publish_date>
+		<description>Kratos is angry at everyone</description>
+		<link>images/igre/th10.jpg</link>
+	</game>
+ 
+</catalog>
