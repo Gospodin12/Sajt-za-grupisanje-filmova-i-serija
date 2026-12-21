@@ -1,0 +1,236 @@
+body{
+	background-color:yellow;
+}
+#pravac{
+    font-size: 20px;
+    color:green;
+    position:relative;
+    top:60px;
+}
+#krevet{
+    height:0;
+    width:0;
+}
+#krevet img{
+        height:130px;
+    width:150px;
+    positioN:relative;
+    left:620px;
+    top:330px;
+}
+#pocetno center input{
+    margin-right: 20px;
+}
+#pocetno center b{
+    position:relative;
+    top:320px;
+    left:20px;
+}
+#pocetno button{
+    width:300px;
+    height:150px;
+
+            font-size: 67px;
+                position:relative;
+    top:300px;
+
+}
+#pitanje img{
+    height:100px;
+    width:70px;
+}
+#pocetno{
+    font-size: 20px;
+    
+}
+#odbr{
+                    position:relative;
+    top:300px;             font-size: 67px;
+    
+}
+#pitanje{
+    position:relative;
+    top:30px; 
+    height:0px;
+    font-size:28px;
+}
+
+#rez{
+       font-size:38px; 
+    
+}
+
+
+#odg{
+    float:left;
+    position:relative;
+    top:150px;
+}
+#odg button{
+        width:250px;
+    height:175px;
+    margin-right: 100px;
+        margin-left: 100px;
+        margin-bottom: 100px;
+            font-size: 37px;
+                position:relative;
+    top:30px;
+}
+#bod #container
+{
+    margin:auto;
+    background-color: lightblue;
+    width:900px;
+    height:750px;
+    margin-top:30px;
+}
+ 
+#tabaska img{
+    height:100px;
+    width:100px;
+    border: 2px solid black;
+    margin-left:30px;
+    position:relative;
+    bottom:500px;
+    left:50px;
+}
+#tabaska table{
+        max-height: 260px;
+
+    position:relative;
+     bottom:250px;
+     left:20px;
+    position:relative;
+    left:55px;
+    border-top:4px solid black;
+    border-left:4px solid black;
+    border-bottom:4px solid black;
+    background-color: white;
+
+    
+}
+#tabaska tr{
+    border-bottom:1px solid black;
+
+}
+#tabaska th{
+      border-right:4px solid black;
+
+}
+#tabaska td{
+     border-right:1px solid black;
+
+}
+#tabaska{
+    height:0;
+         visibility: hidden;
+}
+#kov{
+position:relative;
+width:250px;
+bottom:90px;
+height:400px;
+
+
+}
+
+
+#kov img{
+    position:relative;
+    left:35px;
+    height:200px;
+    width:200px;
+        top:70px;
+}
+#neko{
+    float:end;
+        position:relative;
+    right:590px;
+    top:240px;
+}
+#btn-logout img{ float:left;
+    width:100px;
+   height:100px;
+   
+}
+#search #boj{
+    width:80px;
+}
+#saveti{
+    float:right;
+}
+#search{
+   background-color: white;
+   border: 2px solid black;
+   padding:20px;
+   float:right;
+   height:100px;
+   width:100px;
+}
+#taj{
+    position:relative;
+    right:400px;
+    height:0;
+    width:0;
+    
+}
+#log{
+    text-align: center;
+    margin:auto;
+    width:600px;
+    font-size:18px;
+}
+#bod{
+    background-image: url("images/link/th.jpg");
+        background-color: white;
+        line-height: 1.6;
+}
+#boda{
+    background-color: white;
+        line-height: 1.6;
+
+
+}
+#boda #container{
+    width:800px;
+    height:600px;
+    background-color: white;
+    margin:auto;
+    margin-top: 60px;
+    visibility : hidden;
+    position:relative;
+    bottom:160px;
+}
+#meni {
+    background-image: url("images/glav/XZDsP.jpg");
+    height:40px;
+    position:relative;
+    bottom:16px;
+    left:10px;
+    width:100%;
+}
+#meni ul {
+    list-style-type: none;
+    margin-left:540px;
+    
+}
+#meni ul li {
+    
+        float:left;
+}
+#meni ul li a{
+    text-align: center;
+    padding:12px;
+    font-size: 25px;
+    color:white;
+    text-decoration: none;
+        text-shadow: -1px -1px 0 #000;
+    
+}
+#meni ul li a:hover{
+    color:black;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+#cler{ clear:both; padding-bottom:20px; }

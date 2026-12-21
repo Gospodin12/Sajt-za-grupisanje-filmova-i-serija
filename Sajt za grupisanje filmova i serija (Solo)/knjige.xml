@@ -1,0 +1,182 @@
+<?xml version="1.0"?>
+<catalog>
+	<book id="bk101">
+		<author>George, Martin</author>
+		<title>Song of ice and fire</title>
+		<genre>fantasy</genre>
+		<price>44.95</price>
+		<publish_date>1999-10-01</publish_date>
+		<description>Two kingdoms fight for dominance</description>
+	</book>
+	<book id="bk102">
+		<author>Ralls, Kim</author>
+		<title>Midnight Rain</title>
+		<genre>fantasy</genre>
+		<price>5.95</price>
+		<publish_date>2000-12-16</publish_date>
+		<description>A former architect battles corporate zombies, 
+      an evil sorceress, and her own childhood to become queen 
+      of the world.</description>
+	</book>
+	<book id="bk103">
+		<author>Corets, Eva</author>
+		<title>Maeve Ascendant</title>
+		<genre>fantasy</genre>
+		<price>5.95</price>
+		<publish_date>2000-11-17</publish_date>
+		<description>After the collapse of a nanotechnology 
+      society in England, the young survivors lay the 
+      foundation for a new society.</description>
+	</book>
+	<book id="bk104">
+		<author>Corets, Eva</author>
+		<title>Oberon's Legacy</title>
+		<genre>fantasy</genre>
+		<price>5.95</price>
+		<publish_date>2001-03-10</publish_date>
+		<description>In post-apocalypse England, the mysterious 
+      agent known only as Oberon helps to create a new life 
+      for the inhabitants of London. Sequel to Maeve 
+      Ascendant.</description>
+	</book>
+	<book id="bk105">
+		<author>Corets, Eva</author>
+		<title>The Sundered Grail</title>
+		<genre>fantasy</genre>
+		<price>5.95</price>
+		<publish_date>2001-09-10</publish_date>
+		<description>The two daughters of Maeve, half-sisters, 
+      battle one another for control of England. Sequel to 
+      Oberon's Legacy.</description>
+	</book>
+	<book id="bk106">
+		<author>Randall, Cynthia</author>
+		<title>Lover Birds</title>
+		<genre>romance</genre>
+		<price>4.95</price>
+		<publish_date>2000-09-02</publish_date>
+		<description>When Carla meets Paul at an ornithology 
+      conference, tempers fly as feathers get ruffled.</description>
+	</book>
+	<book id="bk107">
+		<author>Thurman, Paula</author>
+		<title>Splish Splash</title>
+		<genre>romance</genre>
+		<price>4.95</price>
+		<publish_date>2000-11-02</publish_date>
+		<description>A deep sea diver finds true love twenty 
+      thousand leagues beneath the sea.</description>
+	</book>
+	<book id="bk108">
+		<author>Knorr, Stefan</author>
+		<title>Creepy Crawlies</title>
+		<genre>horror</genre>
+		<price>4.95</price>
+		<publish_date>2000-12-06</publish_date>
+		<description>An anthology of horror stories about roaches,
+      centipedes, scorpions  and other insects.</description>
+	</book>
+	<book id="bk109">
+		<author>Kress, Peter</author>
+		<title>Paradox Lost</title>
+		<genre>science Fiction</genre>
+		<price>6.95</price>
+		<publish_date>2000-11-02</publish_date>
+		<description>After an inadvertant trip through a Heisenberg
+      Uncertainty Device, James Salway discovers the problems 
+      of being quantum.</description>
+	</book>
+	<book id="bk110">
+		<author>JRR, Tolkien</author>
+		<title>Lord of the rings</title>
+		<genre>fantasy</genre>
+		<price>36.95</price>
+		<publish_date>1948-12-09</publish_date>
+		<description>Microsoft's .NET initiative is explored in 
+      detail in this deep programmer's reference.</description>
+	</book>
+	<book id="bk111">
+		<author>Spain, Establio</author>
+		<title>Alan Ford</title>
+		<genre>comedy</genre>
+		<price>36.95</price>
+		<publish_date>2000-12-01</publish_date>
+		<description>The Microsoft MSXML3 parser is covered in 
+      detail, with attention to XML DOM interfaces, XSLT processing, 
+      SAX and more.</description>
+	</book>
+	<book id="bk112">
+		<author>Rozanski, Jonathan </author>
+		<title>Growing around</title>
+		<genre>Fantasy</genre>
+		<price>9.95</price>
+		<publish_date>2011-04-16</publish_date>
+		<description>There is the world where children act like adults and adults act like children</description>
+	</book>
+	<book id="bk113">
+		<author>Rowlin, JK</author>
+		<title>Harry Potter: philosopher's stone</title>
+		<genre>fantasy</genre>
+		<price>4.95</price>
+		<publish_date>2000-10-01</publish_date>
+		<description>wizard is figthting evil</description>
+	</book>
+	<book id="bk114">
+		<author>Lee, Stan</author>
+		<title>Old man Logan</title>
+		<genre>fantasy</genre>
+		<price>5.95</price>
+		<publish_date>1935-12-16</publish_date>
+		<description>Old man is figthin orange idiot.</description>
+	</book>
+	<book id="bk115">
+		<author>Uderzo</author>
+		<title>Asterix on olympic games</title>
+		<genre>comedy</genre>
+		<price>8.95</price>
+		<publish_date>1953-12-16</publish_date>
+		<description>Asterix and Obelix go to olimpia</description>
+	</book>
+	<book id="bk116">
+		<author>Miller, Frank</author>
+		<title>Killing joke</title>
+		<genre>horror</genre>
+		<price>15.95</price>
+		<publish_date>1978-12-16</publish_date>
+		<description>Batman fights joker</description>
+	</book>
+	<book id="bk117">
+		<author>King, Stephen</author>
+		<title>IT</title>
+		<genre>horror</genre>
+		<price>5.05</price>
+		<publish_date>1988-02-16</publish_date>
+		<description>Killer clown tortures kids</description>
+	</book>
+	<book id="bk118">
+		<author>Castelli, Alfredo Castelli</author>
+		<title>Martin Mystery</title>
+		<genre>adventure</genre>
+		<price>35.95</price>
+		<publish_date>2000-12-16</publish_date>
+		<description>A spy does spy stuff.</description>
+	</book>
+	<book id="bk119">
+		<author>Christie, Agatha</author>
+		<title>And then there were none</title>
+		<genre>horror</genre>
+		<price>1.95</price>
+		<publish_date>1950-12-16</publish_date>
+		<description>10 people are stuck on the island.</description>
+	</book>
+	<book id="bk120">
+		<author>Andric, Ivo</author>
+		<title>Na drini cuprija</title>
+		<genre>romance</genre>
+		<price>8.95</price>
+		<publish_date>1964-12-16</publish_date>
+		<description>people are doing important stuff on the bridge</description>
+	</book>
+
+
+</catalog>

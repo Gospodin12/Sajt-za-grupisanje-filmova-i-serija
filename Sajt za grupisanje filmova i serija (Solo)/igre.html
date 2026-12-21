@@ -1,0 +1,98 @@
+<!doctype html>
+
+
+<html>
+    <head>
+        
+        <title>Cinematografija</title>
+        <link href="umetnost.css" type="text/css" rel="stylesheet">
+        <script src="jave/javI.js"></script>
+        
+        
+    </head>
+    
+    <body id="bod3">
+            <div id="meni">
+                <ul>
+                    <li>  <a href="login.html"> login </a>      </li>
+                    
+                    <li>  <a href="main.html">glavna strana  </a>         </li>
+           
+                    <li>  <a href="igrice.html">online igre</a>   </li>
+
+                </ul>
+            </div>
+
+    <div id="back2">
+        <h1><b>Igre</b></h1>
+        <p>
+            
+            Video igra je elektronska igra koja uključuje interakciju sa korisničkim interfejsom ili ulaznim uređajem 
+            (kao što je džojstik, kontroler, tastatura ili uređaj za detekciju pokreta) radi generisanja vizuelnih povratnih 
+            informacija sa uređaja za prikaz, koji se najčešće prikazuju u video snimku format na televizoru, kompjuterskom monitoru,
+            displeju sa ravnim ekranom ili ekranu osetljivom na dodir na ručnim uređajima ili slušalicama za virtuelnu stvarnost. Većina 
+            modernih video igara je audio-vizuelna, sa audio dopunom koja se isporučuje preko zvučnika ili slušalica, a ponekad i sa drugim 
+            tipovima senzornih povratnih informacija (npr. haptička tehnologija koja pruža taktilne senzacije), a neke video igre takođe
+            dozvoljavaju ulaz mikrofona i veb kamere za u igri ćaskanje i striming uživo.
+            <br><br>
+Video igre se obično kategorišu prema njihovoj hardverskoj platformi, koja tradicionalno 
+uključuje arkadne video igre, konzolne igre i kompjuterske (PC) igre. Mediumom igara osim price,slike i zvuka, ukljucuje i element interakcije u samu pricu
+ 
+        </p>
+        <div id="klas"> <h2>Evolucija</h2>       <a href="https://www.weforum.org/agenda/2020/11/gaming-games-consels-xbox-play-station-fun/">
+            <img src="images/igre/cr.gif" alt=""/>
+            </a>
+            
+            <ul>
+                <li>Zlatno doba arkadnih igara  </li>
+                <li>Pojava NES-a</li>
+                <li>Pojava SNES-a i playstation-a  </li>
+                <li>Pojava N64-a i PlayStation2 </li>
+                <li>Microsoftsko razvijanje </li>
+                <li>Motion senzori</li>
+                <li>Danasnjica</li>
+                
+                
+            </ul>
+</div>
+        <div id="cler"></div>
+        
+    </div>
+    <div id="back2">
+        <h1><b>Biranje igrica</b></h1>
+        <select id="konzol" onchange="refresh()"></select>
+        <table id="tab2">
+            <tr>
+                <th>Naziv</th>
+                <th>Izdavac</th>
+                <th>Konzola</th>
+            </tr>
+            
+            
+            
+        </table>
+
+        
+        <div id="des">
+           <div id="tv"> <img src="images/igre/tv.png" alt=""/> <br>  </div>
+           <div id="poster"></div>
+           <div id="skripta"><p id="sk"> </p></div>
+           <div id="joy"> <img src="images/igre/ps.png" alt=""/></div>
+           <div id="drug"> 
+               <div id="nepost"><img onclick="kupi()" src="images/igre/dug.png" alt=""/> </div>
+               <div id="gor"><img  onclick="dodaj1(-4,-1)" src="images/igre/gor.png" alt=""/> <br>
+               <img  onclick="dodaj1(-4,1)" src="images/igre/dol.png" alt=""/>
+               <div id="st"><a href="main.html">
+                   <img src="images/igre/str.png" alt=""/>
+                    </a>
+               </div>
+               </div>
+        </div>
+           <div id="pare"></div>
+        <div id="cler"></div>
+    </div>
+        
+    </body>
+    
+    
+</html>

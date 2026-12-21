@@ -1,0 +1,86 @@
+<!doctype html>
+
+
+<html>
+    <head>
+        
+        <title>Cinematografija</title>
+        <link href="umetnost.css" type="text/css" rel="stylesheet">
+        <script src="jave/javF.js"></script>
+        
+        
+    </head>
+    
+    <body onLoad="move()" id="bod4">
+            <div id="meni">
+                <ul>
+                    <li>  <a href="login.html"> login </a>      </li>
+                    
+                    <li>  <a href="main.html">glavna strana  </a>         </li>
+           
+                    <li>  <a href="igrice.html">online igre</a>   </li>
+
+                </ul>
+            </div>
+
+    <div id="back3">
+        <h1 align="center"><b>Filmovi I serije</b></h1>
+ 
+        <p class="klas">Film – koji se naziva i film, filmska slika, pokretna slika, 
+            slika, fotoigra ili (sleng) film – je delo vizuelne umetnosti koje simulira iskustva i 
+            na drugi način komunicira ideje, priče, percepcije, osećanja, lepotu ili atmosferu kroz 
+            upotrebu pokretnih slika. Ove slike su uglavnom praćene zvukom i, ređe, drugim senzornim 
+            stimulacijama. Reč "bioskop", skraćenica za kinematografija, često se koristi za snimanje 
+            filmova i filmsku industriju, kao i za formu umetnosti koja je rezultat toga. <br><br>
+
+        </p>    
+ 
+        <p class="klas">
+            Televizijska emisija – ili jednostavno TV emisija – je opšta referenca na bilo koji sadržaj 
+            proizveden za gledanje na televizijskom prijemniku koji se emituje putem mreže, satelita ili kabla.
+            Ovo uključuje sadržaj koji su napravili televizijski emiteri i sadržaj napravljen za emitovanje od 
+            strane filmskih produkcijskih kompanija. Isključuje najnovije vesti, reklame ili trejlere koji se obično
+            postavljaju između emisija. Televizijske emisije se najčešće zakazuju za emitovanje mnogo unapred i 
+            pojavljuju se u elektronskim vodičima ili drugim TV listama, ali usluge striminga ih često čine dostupnim
+            za gledanje u bilo kom trenutku. Sadržaj u televizijskoj emisiji proizvodi se pomoću jedne od dve 
+            proizvodne metodologije, emisija snimljenih uživo, kao što su varijante i emisije u časopisima vesti
+            snimljene na pozornici televizijskog studija ili sportskih događaja (svi se smatraju linearnim produkcijama).
+            
+        </p>
+    </div>
+        <div id="slik">
+
+            <img  src="images/filmovi/f.jpg" alt=""/>
+            <img src="images/filmovi/3b0e0c97debf9d80ca23816dd63b060b.jpg" alt=""/>
+            <div class="anima">       <div id="pom1">  <img onclick="promeni1()" id="val"src="images/filmovi/wal.png" alt=""/> </div>  </div>
+             <div class="anima">        <div id="pom2">   <img onclick="promeni2()"  id="kum"src="images/filmovi/kum.png" alt=""/></div>   </div>
+        </div>
+    <div id="back3">
+        <h1><b>Biranje Filmova I Serija</b></h1>
+        <div id="tabaska">
+            <div id="inp">Filmovi <input onchange="refresh()" id="f" type=checkbox checked>  Serije <input onchange="refresh()" id="s" type=checkbox checked > </div>
+            <table id="tab3">
+                <tr>
+                    <th>Naziv</th>
+                    <th>Trajanje</th>
+                    <th>Rating</th>
+                </tr>
+
+
+            </table>
+        </div> 
+        <div id="des">
+            <div id="platno">
+                <img src="images/filmovi/a.png" alt=""/><br>
+            </div>
+                
+               <div id="proja" > <img onclick="pali()" src="images/filmovi/pro.png" alt=""/> </div> 
+               <div id="skripta"></div>
+        </div>     
+        <div id="cler"></div>
+        
+        
+    </body>
+    
+    
+</html>

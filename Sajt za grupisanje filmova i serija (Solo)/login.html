@@ -1,0 +1,90 @@
+<!doctype html>
+
+
+<html>
+    <head>
+        
+        <title>Cinematografija</title>
+        <link href="umetnost2.css" type="text/css" rel="stylesheet">
+        <script src="jave/l.js"></script>
+        
+        
+    </head>
+    
+    <body id="boda">
+            <div id="meni">
+                <ul>
+                    <li>  <a href="login.html"> login </a>      </li>
+                    
+                    <li>  <a href="main.html">glavna strana  </a>         </li>
+           
+                    <li>  <a href="igrice.html">online igre</a>   </li>
+
+                </ul>
+            </div>
+
+        
+        <div id="log">
+            <div id="cnt-user">
+                <div>Ime</div>
+                <div><input id="ime" onkeyup="nazovi()" value="Vuk Trajanovic" type="text"></div>
+            </div>
+            <div id="cnt-pass">
+
+                <div>Lozinka</div>
+                <div><input id="loz" type="password" value="12sdwza34"></div>
+            </div>
+            lozinka otkrivena <input id="lozinOrkti" type="checkbox" onchange="otkri()"> <br>
+            <button id="btn-login" onclick="onLog()">Uloguj se</button>
+            <div id="error"></div>
+
+        </div>
+
+
+        
+    <div id="container"  onmouseout="zatvori()">
+                <button id="btn-logout" onclick="odLog()">   <img src="images/exit.png" alt=""/></button>
+ 
+        <div id="saveti">
+            <div id='taj'></div>
+            <div id="search">
+
+                    <select id="sela" name="pozadina"  onChange="namesti()">
+                        <option value="0" selected>prazno</option>
+                        <option value="1">suma</option>
+                        <option value="2">plaza</option>
+                        <option value="3">noc</option>
+                        <option value="4">most</option>
+
+                    </select>
+                <input id="boj" name="boja unutrasnjice" type="text" onkeyup="boja()">
+                <form>
+                kovceg  <input id="kofa" type="radio" name="kovceg" value="kov" onchange="menjaj()" checked><br>
+                   kofer <input id="kofa2" type="radio"  name="kovceg"  value="kof" onchange="menjaj()"> 
+                   </form>
+                
+
+
+            </div>
+            <div id="neko">
+
+                
+                <div id="kov"   onmouseover="otvori()"  >
+                    <img  src="images/login/kov2.png" >
+                </div>
+                                <div id="tabaska">
+                    <img onclick="ubaci(this)" src="images/login/s.png" alt=""/> <br>
+                    <img onclick="ubaci(this)" src="images/login/sof.png" alt=""/>
+                    
+                </div>
+            </div>
+        </div>
+                <div id="krevet">
+                    
+                </div>
+    </div>
+        
+    </body>
+    
+    
+</html>

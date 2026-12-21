@@ -1,0 +1,679 @@
+#kur{
+    background-image: url("images/374853.jpg");
+}
+
+#pom1{
+        position:relative;
+    bottom:0;
+    right:0;
+}
+#pom2{
+        position:relative;
+    bottom:0;
+    right:0;
+}
+#kum{
+    position:relative;
+    bottom:175px;
+    right:-830px;
+}
+#val{
+    position:relative;
+    bottom:530px;
+    right:100px;
+}
+
+#bod4 .anima{
+    height:0;
+    width:0;
+}
+
+#bod4 .anima img{
+    height:100px;
+    width:100px;
+    border:none;
+}
+
+
+#bod4 #skripta{
+    color:black;
+    width:300px;
+    float:right;
+    position:relative;
+    bottom:400px;
+    left:-40px;
+    font-size: 10px;
+    opacity:0.5;
+    visibility: hidden;
+    
+}
+#znak{
+    border: 1px solid black;
+    padding: 12px;
+    float:right;
+    position:relative;
+    bottom:84px;
+    right:70px;
+    
+}
+#back3 video{
+    position:relative;
+    bottom:150px;
+    left:120px;
+}
+#bod4 #skripta button{
+    
+    width:35px;  height:15px;
+        font-size: 10px;
+    
+}
+#platno img{
+    
+    width:300px;
+    height:300px;
+    position:relative;
+    right:60px;
+    top:40px;
+}
+#proja img{
+    
+    width:150px;
+    height:150px;
+        position:relative;
+    right:-261px;
+        top:-90px;
+
+}
+#inp{
+    float:left;
+
+    height:0;
+    position:relative;
+    bottom:39px;
+}
+#proja img:hover{
+    
+    border: 1px solid black;
+}
+#tabaska{
+    height:500px;
+    float:left;
+        position:relative;
+    bottom:-44px;
+    
+}
+#slik{
+    margin:auto;
+        width: 1040px;
+            border: 6px solid red;
+                    padding-bottom: 20px;
+        padding-top: 20px;
+}
+#slik img{
+     margin-left: 110px;
+    height:225px;
+
+        width: 340px;
+        margin-bottom: 90px;
+        margin-top: 90px;
+        border: 6px solid red;
+}
+#bod4 #klas img:hover {
+    background-color: white;
+    opacity: 0.5 ;
+    border-radius: 30px;
+    border: 2px solid white;
+}
+
+#bod4 #des img{
+    float:left;
+
+}
+#bod4 #des{
+    float:left;
+    position:relative;
+   right:100px;
+}
+
+
+
+#bod4{
+
+    line-height: 1.6;
+    background-image: url("images/filmovi/giphy.gif");
+
+    background-color: #303d57;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+        background-repeat: no-repeat;
+    
+    
+}
+#back3 .klas{
+    margin:-10px 30px 10px 30px;
+    
+} #back3 b{margin-left:20px;}
+#back3{
+    width: 1000px;
+    font-family: serif;
+    font-size: 16px;
+    padding: 12px;
+    margin:auto;
+    color:white;
+    text-align: justify;
+    background-image: url("images/filmovi/tt.jpg");
+
+    padding-left: 40px;
+    background-size: 100% 100%;
+
+    
+}
+#back3 h1{
+    font-size: 40px;
+    background-color: white;
+    color:lightskyblue ;
+    text-shadow: -1px -1px 0 #000;
+    position:relative;
+    bottom:20px;
+}
+
+#back3 table{
+    border-radius: 20px;
+
+}
+#tab3{   text-align: center; float:left;      margin-right:100px;
+         width:430px;  color:white; text-shadow:-1px -1px 0 blue;
+                         }
+#tab3 tr{       
+    background-image:  url("images/filmovi/cd.png");  
+
+    background-size: 100% 100%;
+        background-repeat: no-repeat;
+}
+#tab3 tr:hover{    border:3px solid red; color:red;        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+#st{
+                   position:relative;
+    bottom:8px;
+    left:120px; 
+}
+#nepost{
+    height:0;
+
+}
+#gor{
+                position:relative;
+    bottom:57px;
+    left:-240px;
+   margin-bottom: 30px;
+   padding-bottom: 40px;
+   height:0;
+   width:0;
+}
+#gor img{
+       margin-bottom: 8px;
+}
+#drug{
+    width:0;
+    height:0;
+
+}
+#drug img{
+        height:30px;
+    width:30px;
+            position:relative;
+    bottom:260px;
+    left:335px;
+}
+#drug img:hover{
+    border: 2px solid black;
+}
+#tara{
+    background-color: red;
+    color:red;
+    border: 3px solid red}
+
+#bod3 #skripta p{
+    position:relative;
+    bottom:300px;
+    right:130px;
+    border: none;
+    font-size: 16px;
+    text-decoration: aqua;
+    width:200px;
+    
+}
+#bod3 #skripta{
+    width:0;
+    height:0;
+    position: relative;
+    right:135px;
+    bottom:10px;
+    
+}
+#bod3 #poster{
+    height:0;
+    width:0;
+}
+#bod3 #poster img{
+    height:140px;
+    width:110px;
+    position: relative;
+    bottom:250px;
+    left:50px
+}
+#konzol{
+    position:relative;
+    right:70px;
+    top:55px;
+}
+#tv img{
+        height:320px;
+    width:430px;
+    
+}
+#joy img{
+        height:400px;
+    width:450px;
+    
+}
+#pare{
+    height:0;
+    width:100px;
+    position:relative;
+    font-size: 23px;
+    bottom:340px;
+    left:184px;
+    color:black;
+        text-align:center;
+        
+}
+#des{
+    float:left;
+}
+ 
+#tab2{   text-align: center; float:left;  background-color:black; margin-right:100px;
+         width:430px;  color:black; position:relative; top:55px;
+                         }
+#tab2 th{      border-collapse: collapse; border: 1px  solid black; background-color:white        }
+#tab2 td{     border-collapse: collapse; border: 1px  solid black;  background-color:white         }
+
+#bod3 p{
+    float:left;
+    width:450px;
+    border-right: 2px solid white;
+    padding-right: 30px;
+}
+#bod3 h1{
+    font-size: 60px;
+    color:red;
+    text-shadow: -1px -1px 0 #000;
+    
+}
+#bod3 #klas img{
+    height:200px;
+    width:300px;
+    
+    
+}
+#bod3 #klas {
+color:lightgreen;
+margin-left: 600px;
+position: relative;
+height:100px;
+
+    
+}
+#klas ul{
+    list-style-image: url("images/igre/mala.png");
+
+}
+
+#bod3 #klas img:hover {
+    background-color: white;
+    opacity: 0.5 ;
+    border-radius: 30px;
+    border: 2px solid white;
+}
+
+
+
+
+
+
+#bod{
+
+    line-height: 1.6;
+    background-image: url("images/s.jpg");
+    background-repeat: no-repeat;
+    background-color: #303d57;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    
+    
+}
+#bod2{
+
+    line-height: 1.6;
+    background-image: url("images/books/wp2036988.png");
+    background-repeat: no-repeat;
+    background-color: #303d57;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    
+    
+}    
+#bod3{
+
+    line-height: 1.6;
+        background-image: url("images/igre/poz.jpg");
+
+    background-repeat: no-repeat;
+    background-color: #303d57;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    
+    
+}     
+#skripta{
+    float:right;
+        position: relative;
+        bottom:-10px;
+        width:100px;
+        right:100px;
+        
+       height:0;
+        font-size: 11px;
+}
+#dugmad{
+    position:relative;
+    bottom:-245px;
+    left:50px;
+ 
+     height:0;
+    
+}
+#titule{
+    float:left;
+        position: relative;
+        bottom:-30px;
+        width:100px;
+        right:-60px;
+        
+       height:0;
+        font-size: 11px;
+}
+#knjiga{
+    height:299px;
+    width:10px;
+    border-right: 2px solid black;
+        border-top: 2px solid black;
+            border-bottom: 2px solid black;
+    background-color: red;
+    float:left;
+}
+#polica{
+    height:300px;
+    width:300px;
+    border: 10px solid brown;
+    float: right;
+    margin-right:40px;     margin-top:40px;
+    position:absolute;
+    margin-left:625px;
+        margin-top:325px;
+}
+
+#desneStvari{
+    position:relative;
+    top:29px;
+}
+
+#odeljak #pretraga{
+     margin-bottom:10px;
+     margin-left:80px;
+}
+#tab1{   text-align: center;  margin-left:80px; background-color:yellow; margin-right:100px;
+         width:430px; 
+                         }
+                         
+                         #odeljak{
+                             height:800px;  float:left;
+                         }
+#tab1 th{      border-collapse: collapse; border: 1px  solid black        }
+#tab1 td{     border-collapse: collapse; border: 1px  solid black        }
+#container{
+    width: 1000px;
+    font-family:  Verdana;
+    font-size: 14px;
+    padding: 12px;
+    margin:auto;
+    border-left: 2px solid red;
+        border-right: 2px solid red;
+
+    
+}
+
+#back1{
+    width: 1000px;
+    font-family: serif;
+    font-size: 16px;
+    padding: 12px;
+    margin:auto;
+
+    text-align: justify;
+    background-image: url("images/books/aaa.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-left: 40px;
+    background-size: 100% 100%;
+    margin-bottom: 30px;
+    
+}
+#back2{
+    width: 1000px;
+    font-family: serif;
+    font-size: 16px;
+    padding: 12px;
+    margin:auto;
+
+    text-align: justify;
+    color:white;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-left: 40px;
+    background-size: 100% 100%;
+    margin-bottom: 30px;
+ 
+}
+
+#im{
+    height:300px;
+    width:330px;
+    float:right;     margin-right:540px;
+    position:absolute;
+    
+}
+#hnek{
+    position:relative;
+    right:35px;
+}
+#film img{
+   margin-left: 300px;
+    height:200px;
+    width:200px;
+    
+}
+#film video{
+border:21px solid gray;
+margin-left: 40px;
+    
+}
+#ispod{
+        margin-left:160px;
+        width:800px;
+        margin-top:15px;
+
+
+}
+
+#centar #container{
+    border: none;
+}
+
+
+
+#vid
+{
+    text-align: center;
+}
+ 
+
+#glavno{
+
+    color:green;
+    font-size: 30px;
+     text-shadow: -1px -1px 4 #000;
+          text-shadow: -1px -1px 5 #234;
+}
+#glavno b{
+    color:blue;
+    
+}
+#ispod img{
+   padding-right:600px;
+}
+#josIs{
+    padding-top: 250px;
+    margin-left: 150px;
+        margin-bottom: 250px;
+         margin-left:290px;
+}
+
+#centar{
+    background-image: url("images/glav/duga.jpg"); 
+    padding-top:20px;
+    padding-bottom:20px;
+    color:white;
+    text-shadow: -1px -1px 0 #000;
+    font-size: 32px;
+    
+    margin-bottom:17px;
+        margin-top:17px;
+ 
+}
+
+#back1 .klas{
+float:left;
+width:350px;
+margin-left:80px;
+}
+
+#back1 .klas img{
+    width:130px;
+    height:130px;
+    float:right;
+    padding:20px;
+    
+}
+
+#bod2 hr{color:black; clear: both;   border-top: 1px solid black;   margin-right: 50px;}
+#bod2 h1{
+    font-size: 60px;
+    color:yellowgreen;
+    text-shadow: -1px -1px 0 #000;
+    margin-left:80px;
+}
+.clanovi{
+    background-color: white;
+    float:left;
+    width:250px;
+    margin-left:53px;
+    margin-bottom:30px;
+    height:200px;
+}
+
+.clanovi:hover 
+{
+    border:  6px solid yellow ;
+    opacity: 30px;
+}
+
+.clanovi a img{
+       height:200px;
+
+       width:250px; 
+
+          
+}
+.clanovi a h2{
+           position:relative;
+     bottom: 150px;
+     left:60px;
+     float:left;
+     color:white;
+     font-size: 30px;
+
+}
+
+
+
+
+
+#meni {
+    background-image: url("images/glav/XZDsP.jpg");
+    height:40px;
+    position:relative;
+    bottom:16px;
+    left:10px;
+    width:100%;
+}
+#meni ul {
+    list-style-type: none;
+    margin-left:540px;
+    
+}
+#meni ul li {
+    
+        float:left;
+}
+#meni ul li a{
+    text-align: center;
+    padding:12px;
+    font-size: 25px;
+    color:white;
+    text-decoration: none;
+        text-shadow: -1px -1px 0 #000;
+    
+}
+#meni ul li a:hover{
+    color:black;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+#footer{
+    margin-top:40px;
+    background-color: gray;
+    opacity: 50;
+    color:white;
+    text-align: center;
+    float:left;
+    padding-top:23px;
+    padding-bottom :23px;
+    border-radius: 12px;
+
+    
+}
+#cler{ clear:both; padding-bottom:20px; }
